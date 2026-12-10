@@ -1,0 +1,51 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Laravel
+.env
+.env.backup
+.env.production
+.env.testing
+/auth.json
+/bootstrap/cache/*.php
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+
+# IDE & Editors
+.idea
+.vscode
+.phpactor.json
+.phpunit.result.cache
+.phpunit.cache
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+/.codex
+/.cursor/
+/.nova
+/.zed
+
+# OS & Runtime
+.DS_Store
+Thumbs.db
+*.log
+*.exe
+ngrok.exe
+
+# Testing & Cache
+/.phpunit.cache
+.phpunit.result.cache
+
+# Project Specific
+graphify-out
+.claude
+.agents
+.opencode
+.ecc
+
+# Public generated assets
+/public/fonts-manifest.dev.json
